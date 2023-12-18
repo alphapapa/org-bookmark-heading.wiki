@@ -4,6 +4,8 @@
 
 See https://github.com/alphapapa/org-bookmark-heading/issues/20
 
+If you are using Bookmarks+, the following functions add support for org bookmarks in Bookmarks+ filtering.
+
 ```
 (defun bmkp-org-bookmark-p (bookmark)
     "Return non-nil if BOOKMARK bookmarks an Org heading."
